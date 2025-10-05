@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f5f7fb url("./assets/sara-bg.jpg") center/cover no-repeat fixed;
+}
+.page { min-height: 100%; backdrop-filter: saturate(110%); }
